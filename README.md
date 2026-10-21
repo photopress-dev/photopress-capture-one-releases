@@ -38,6 +38,10 @@ The plugin checks your site's image size limit before uploading, so WordPress ne
 
 Add every site you publish to, each with its own login, and choose one each time you publish. **Test Connection** checks the site, your login and PhotoPress, and says exactly what to fix. Passwords are kept in your Mac's Keychain. [More](https://github.com/photopress-dev/photopress-capture-one-releases/wiki/Setting-up-a-website)
 
+## Trial and license
+
+PhotoPress for Capture One works for **14 days** from first use. After that, publishing needs a license, which can be activated on two Macs. [More](https://github.com/photopress-dev/photopress-capture-one-releases/wiki/License)
+
 ## Requirements
 
 - **Capture One 16** on macOS 12 or later

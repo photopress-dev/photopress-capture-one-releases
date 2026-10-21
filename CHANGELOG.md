@@ -2,6 +2,10 @@
 
 Each version's notes are also on its [release](https://github.com/photopress-dev/photopress-capture-one-releases/releases).
 
+## 1.4.0
+
+- A 14-day trial, then a license key, activated on the **License** tab of **Capture One › Settings › Plugins › PhotoPress** on up to two Macs.
+
 ## 1.3.3
 
 - Fixed: images whose file names contain spaces or certain other characters were uploaded again instead of being updated. WordPress changes such names when it saves an upload (a space becomes a hyphen), and the plugin now looks for the name as WordPress saved it.
