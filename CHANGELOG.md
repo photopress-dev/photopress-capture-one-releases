@@ -5,6 +5,7 @@ Each version's notes are also on its [release](https://github.com/photopress-dev
 ## 1.4.0
 
 - A 14-day trial, then a license key, activated on the **License** tab of **Capture One › Settings › Plugins › PhotoPress** on up to two Macs.
+- **File name suffix**, on the Advanced tab: text added to the file name after a dot, so `IMG_1234.jpg` is published as `IMG_1234.pa.jpg`.
 
 ## 1.3.3
 
