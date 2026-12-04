@@ -8,7 +8,7 @@ PhotoPress for Capture One is a Capture One publishing plugin. It works with the
 
 This repository is where you **download releases**, **read the documentation** and **report problems**. The plugin's source code is not published here.
 
-**[Download the latest release](https://github.com/photopress-dev/photopress-capture-one-releases/releases/latest)** · **[Documentation](https://github.com/photopress-dev/photopress-capture-one-releases/wiki)** · **[Report a problem](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose)**
+**[Download the latest release](https://updates.photopress.io/capture-one/download)** · **[Documentation](https://github.com/photopress-dev/photopress-capture-one-releases/wiki)** · **[Report a problem](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose)**
 
 ## Features
 
@@ -50,7 +50,7 @@ PhotoPress for Capture One works for **14 days** from first use. After that, pub
 
 ## Install
 
-1. Download the latest `PhotoPress-x.y.z.zip` from [Releases](https://github.com/photopress-dev/photopress-capture-one-releases/releases/latest).
+1. Download the latest `PhotoPress-x.y.z.zip` from the [latest release](https://updates.photopress.io/capture-one/download).
 2. Unzip it and double-click **PhotoPress.coplugin**, or install it under **Capture One › Settings › Plugins**.
 3. Restart Capture One if it asks you to.
 
