@@ -60,5 +60,9 @@ Then [set up your website](https://github.com/photopress-dev/photopress-capture-
 
 - **Documentation:** the [wiki](https://github.com/photopress-dev/photopress-capture-one-releases/wiki), including [Troubleshooting](https://github.com/photopress-dev/photopress-capture-one-releases/wiki/Troubleshooting).
 - **Found a problem?** [Open an issue](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose). The form asks for the details that help most.
-- **What's changed:** the [changelog](CHANGELOG.md) and [Releases](https://github.com/photopress-dev/photopress-capture-one-releases/releases).
+- **What's changed:** the [changelog](CHANGELOG.md) and [Releases](https://updates.photopress.io/capture-one/releases).
 - **Security issues:** please don't post them publicly. See [SECURITY.md](SECURITY.md).
+
+## Terms
+
+[Terms of Use](https://photopress.io/terms/) · [Privacy Policy](https://photopress.io/privacy/) · [Refund Policy](https://photopress.io/refunds/)
