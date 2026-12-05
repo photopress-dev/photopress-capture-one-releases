@@ -2,6 +2,10 @@
 
 Each version's notes are also on its [release](https://github.com/photopress-dev/photopress-capture-one-releases/releases).
 
+## 1.4.1
+
+- Links from the plugin to photopress.io and to checkout say which plugin and version they came from, and which link was clicked. They carry nothing about you.
+
 ## 1.4.0
 
 - A 14-day trial, then a license key, activated on the **License** tab of **Capture One › Settings › Plugins › PhotoPress** on up to two Macs.
