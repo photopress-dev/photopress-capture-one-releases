@@ -6,6 +6,10 @@ Each version's notes are also on its [release](https://github.com/photopress-dev
 
 - A 14-day trial, then a license key, activated on the **License** tab of **Capture One › Settings › Plugins › PhotoPress** on up to two Macs.
 - **File name suffix**, on the Advanced tab: text added to the file name after a dot, so `IMG_1234.jpg` is published as `IMG_1234.pa.jpg`.
+- The plugin says when a newer version is available, with a link to download it, and when a major version will stop getting updates. It checks at most once a day, after publishing, and sends nothing about you.
+- If your site's PhotoPress for WordPress has been updated past what this version supports, publishing stops and says to update the plugin.
+- Fixed: typing in the plugin's settings could move the cursor out of the field.
+- Fixed: Test Connection could fail on sites where another plugin stores user permissions in an unusual form.
 
 ## 1.3.3
 
