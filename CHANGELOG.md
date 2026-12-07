@@ -2,6 +2,10 @@
 
 Each version's notes are also on its [release](https://github.com/photopress-dev/photopress-capture-one-releases/releases).
 
+## 1.4.2
+
+- License checks keep working as Polar updates its API. If a version ever can't check its license, it keeps publishing for 30 days and says which version to update to.
+
 ## 1.4.1
 
 - Links from the plugin to photopress.io and to checkout say which plugin and version they came from, and which link was clicked. They carry nothing about you.
