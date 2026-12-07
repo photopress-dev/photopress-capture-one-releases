@@ -1,4 +1,7 @@
 {
   "endOfUpdates": {},
-  "latest": "1.4.1"
+  "latest": "1.4.2",
+  "latestByMajor": {
+    "1": "1.4.2"
+  }
 }
